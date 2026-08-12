@@ -2,7 +2,7 @@
 
 ## Description
 
-Mojí is a real-time chat platform that allows users to communicate instantly through online messaging.
+Moji is a real-time chat platform that allows users to communicate instantly through online messaging.
 
 The project focuses on building a complete chat system with user authentication, conversation management, and real-time message delivery.
 
