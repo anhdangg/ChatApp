@@ -1,4 +1,4 @@
-# Mojí - Real-time Chat Platform
+# Moji - Real-time Chat Platform
 
 ## Description
 
